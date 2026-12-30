@@ -1,0 +1,29 @@
+[package]
+name = "cpr-image-mapping"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.99.1"
+publish = false
+license = "MIT"
+description = "Independent image request controls and model mapping for Codex Proxy RS"
+repository = "https://github.com/hqw567/cpr-image-mapping"
+
+[dependencies]
+gateway-plugin-sdk = { git = "https://github.com/zyycn/codex-proxy-rs.git", rev = "e110812fe1b6726459ce709ec11e7cb4f59c9643", features = ["io"] }
+httparse = "1.10"
+memchr = "2.8"
+mime = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["raw_value"] }
+tokio = { version = "1.52", default-features = false, features = ["io-std", "macros", "rt"] }
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+
+[lints.rust]
+unsafe_code = "forbid"
+warnings = "deny"
+
+[lints.clippy]
+all = "deny"

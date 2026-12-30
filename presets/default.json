@@ -1,0 +1,11 @@
+{
+  "mode": "仅参数",
+  "source": "gpt-image-2",
+  "target": "gpt-image-2.6-sunburst",
+  "sizeMode": "保持原样",
+  "sizeValue": "3840x2160",
+  "qualityMode": "保持原样",
+  "qualityValue": "high",
+  "backgroundMode": "保持原样",
+  "backgroundValue": "opaque"
+}

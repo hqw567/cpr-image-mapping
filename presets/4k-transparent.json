@@ -1,0 +1,9 @@
+{
+  "mode": "仅参数",
+  "sizeMode": "强制覆盖",
+  "sizeValue": "3840x2160",
+  "qualityMode": "强制覆盖",
+  "qualityValue": "high",
+  "backgroundMode": "强制覆盖",
+  "backgroundValue": "transparent"
+}
